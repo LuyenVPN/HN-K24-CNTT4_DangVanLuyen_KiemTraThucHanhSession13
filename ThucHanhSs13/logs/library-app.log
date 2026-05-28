@@ -1,0 +1,146 @@
+2026-05-28T08:02:33.060+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] c.e.t.ThucHanhSs13Application            : Starting ThucHanhSs13Application using Java 21.0.10 with PID 19900 (C:\Users\luyen\Downloads\Session13\ThucHanhSs13\build\classes\java\main started by luyen in C:\Users\luyen\Downloads\Session13\ThucHanhSs13)
+2026-05-28T08:02:33.061+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] c.e.t.ThucHanhSs13Application            : No active profile set, falling back to 1 default profile: "default"
+2026-05-28T08:02:33.501+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-28T08:02:33.527+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 1 JPA repository interface.
+2026-05-28T08:02:33.781+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-28T08:02:33.783+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-28T08:02:33.783+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-28T08:02:33.834+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 765 ms
+2026-05-28T08:02:33.983+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-28T08:02:34.071+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-28T08:02:34.075+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-05-28T08:02:34.099+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@14629929
+2026-05-28T08:02:34.099+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-05-28T08:02:34.101+07:00  WARN 19900 --- [ThucHanhSs13] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-28T08:02:34.102+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-28T08:02:34.183+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-28T08:02:34.246+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-28T08:02:34.713+07:00  WARN 19900 --- [ThucHanhSs13] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-28T08:02:35.286+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-28T08:02:35.289+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] c.e.t.ThucHanhSs13Application            : Started ThucHanhSs13Application in 2.344 seconds (process running for 794.119)
+2026-05-28T08:02:35.292+07:00  INFO 19900 --- [ThucHanhSs13] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-28T08:03:07.613+07:00  INFO 19900 --- [ThucHanhSs13] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (1 addition, 0 deletions, 1 modification)
+2026-05-28T08:03:07.621+07:00  INFO 19900 --- [ThucHanhSs13] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-28T08:03:07.628+07:00  INFO 19900 --- [ThucHanhSs13] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-28T08:03:07.630+07:00  INFO 19900 --- [ThucHanhSs13] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-28T08:03:07.630+07:00  INFO 19900 --- [ThucHanhSs13] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-05-28T08:03:07.637+07:00  INFO 19900 --- [ThucHanhSs13] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+[2026-05-28 08:03:14] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Starting ThucHanhSs13Application using Java 21.0.10 with PID 19900 (C:\Users\luyen\Downloads\Session13\ThucHanhSs13\build\classes\java\main started by luyen in C:\Users\luyen\Downloads\Session13\ThucHanhSs13)
+[2026-05-28 08:03:14] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 08:03:15] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 08:03:15] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 18 ms. Found 1 JPA repository interface.
+[2026-05-28 08:03:15] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 08:03:15] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 08:03:15] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+[2026-05-28 08:03:15] [INFO] [org.springframework.boot.web.context.servlet.WebApplicationContextInitializer] - Root WebApplicationContext: initialization completed in 715 ms
+[2026-05-28 08:03:15] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 08:03:15] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 08:03:15] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-6 - Starting...
+[2026-05-28 08:03:15] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@485747ed
+[2026-05-28 08:03:15] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-6 - Start completed.
+[2026-05-28 08:03:15] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 08:03:15] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 08:03:16] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 08:03:16] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 08:03:16] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 08:03:17] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 08:03:17] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Started ThucHanhSs13Application in 2.411 seconds (process running for 835.895)
+[2026-05-28 08:03:17] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
+[2026-05-28 08:06:08] [INFO] [org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] - Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+[2026-05-28 08:06:08] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Commencing graceful shutdown. Waiting for active requests to complete
+[2026-05-28 08:06:08] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Graceful shutdown complete
+[2026-05-28 08:06:08] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 08:06:08] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-6 - Shutdown initiated...
+[2026-05-28 08:06:08] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-6 - Shutdown completed.
+[2026-05-28 08:06:08] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Starting ThucHanhSs13Application using Java 21.0.10 with PID 19900 (C:\Users\luyen\Downloads\Session13\ThucHanhSs13\build\classes\java\main started by luyen in C:\Users\luyen\Downloads\Session13\ThucHanhSs13)
+[2026-05-28 08:06:08] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 08:06:08] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 08:06:08] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interface.
+[2026-05-28 08:06:09] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 08:06:09] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 08:06:09] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+[2026-05-28 08:06:09] [INFO] [org.springframework.boot.web.context.servlet.WebApplicationContextInitializer] - Root WebApplicationContext: initialization completed in 625 ms
+[2026-05-28 08:06:09] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 08:06:09] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 08:06:09] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-7 - Starting...
+[2026-05-28 08:06:09] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a5e9700
+[2026-05-28 08:06:09] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-7 - Start completed.
+[2026-05-28 08:06:09] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 08:06:09] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 08:06:09] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 08:06:09] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 08:06:09] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 08:06:09] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 08:06:09] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Started ThucHanhSs13Application in 1.353 seconds (process running for 1008.66)
+[2026-05-28 08:06:09] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
+[2026-05-28 08:06:11] [INFO] [org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] - Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+[2026-05-28 08:06:11] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Commencing graceful shutdown. Waiting for active requests to complete
+[2026-05-28 08:06:11] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Graceful shutdown complete
+[2026-05-28 08:06:11] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 08:06:11] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-7 - Shutdown initiated...
+[2026-05-28 08:06:11] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-7 - Shutdown completed.
+[2026-05-28 08:06:11] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Starting ThucHanhSs13Application using Java 21.0.10 with PID 19900 (C:\Users\luyen\Downloads\Session13\ThucHanhSs13\build\classes\java\main started by luyen in C:\Users\luyen\Downloads\Session13\ThucHanhSs13)
+[2026-05-28 08:06:11] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 08:06:11] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 08:06:11] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 16 ms. Found 1 JPA repository interface.
+[2026-05-28 08:06:12] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 08:06:12] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 08:06:12] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+[2026-05-28 08:06:12] [INFO] [org.springframework.boot.web.context.servlet.WebApplicationContextInitializer] - Root WebApplicationContext: initialization completed in 652 ms
+[2026-05-28 08:06:12] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 08:06:13] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 08:06:13] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-8 - Starting...
+[2026-05-28 08:06:13] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d3c12c7
+[2026-05-28 08:06:13] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-8 - Start completed.
+[2026-05-28 08:06:13] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 08:06:13] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 08:06:13] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 08:06:13] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 08:06:13] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 08:06:14] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 08:06:14] [INFO] [com.example.thuchanhss13.ThucHanhSs13Application] - Started ThucHanhSs13Application in 2.997 seconds (process running for 1013.172)
+[2026-05-28 08:06:14] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
